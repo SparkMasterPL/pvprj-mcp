@@ -20,7 +20,7 @@ A layout can have three modules and three assignments and still be wrong. The sy
 Use Python 3.12 and Git. From PowerShell in a new directory:
 
 ```powershell
-git clone https://github.com/SparkMaster/pvprj-mcp.git
+git clone https://github.com/SparkMasterPL/pvprj-mcp.git
 Set-Location pvprj-mcp
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install .
