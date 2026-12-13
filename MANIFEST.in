@@ -1,0 +1,3 @@
+include examples/make_demo.py
+include tests/test_reader.py tests/test_stdio.py
+include SECURITY.md CONTRIBUTING.md COMPATIBILITY.md CHANGELOG.md

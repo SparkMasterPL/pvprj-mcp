@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pvprj-mcp"
+version = "0.1.0rc1"
+description = "Read-only MCP server for inspecting saved PV*SOL project snapshots"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["mcp==2.3.0"]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["photovoltaics", "pvprj", "mcp", "pvsol"]
+
+[project.scripts]
+pvprj-mcp = "pvprj_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
